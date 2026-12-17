@@ -1,0 +1,119 @@
+26/12/17 15:30:40 INFO ResourceUtils: ==============================================================
+26/12/17 15:30:40 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/17 15:30:40 INFO ResourceUtils: ==============================================================
+26/12/17 15:30:40 INFO SparkContext: Submitted application: FinalRecoveryValidation
+26/12/17 15:30:40 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/17 15:30:40 INFO ResourceProfile: Limiting resource is cpu
+26/12/17 15:30:40 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/17 15:30:40 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/17 15:30:40 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/17 15:30:40 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/17 15:30:40 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/17 15:30:40 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/17 15:30:40 INFO Utils: Successfully started service 'sparkDriver' on port 42215.
+26/12/17 15:30:40 INFO SparkEnv: Registering MapOutputTracker
+26/12/17 15:30:40 INFO SparkEnv: Registering BlockManagerMaster
+26/12/17 15:30:40 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/17 15:30:40 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/17 15:30:40 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/17 15:30:40 INFO DiskBlockManager: Created local directory at /home/ubuntu/kafka-spark-streaming/data/spark_tmp/blockmgr-9be47238-0ce7-433b-aaa9-601f39ae5583
+26/12/17 15:30:41 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/17 15:30:41 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/17 15:30:41 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/17 15:30:41 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/17 15:30:41 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/17 15:30:41 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/17 15:30:41 INFO Executor: Starting executor ID driver on host localhost
+26/12/17 15:30:41 INFO Executor: OS info Linux, 7.0.0-1021-aws, amd64
+26/12/17 15:30:41 INFO Executor: Java version 17.0.21.1
+26/12/17 15:30:41 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/17 15:30:41 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@2813b04c for default.
+26/12/17 15:30:41 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 44273.
+26/12/17 15:30:41 INFO NettyBlockTransferService: Server created on localhost:44273
+26/12/17 15:30:41 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/17 15:30:41 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 44273, None)
+26/12/17 15:30:41 INFO BlockManagerMasterEndpoint: Registering block manager localhost:44273 with 434.4 MiB RAM, BlockManagerId(driver, localhost, 44273, None)
+26/12/17 15:30:41 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 44273, None)
+26/12/17 15:30:41 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 44273, None)
+
+========== RECOVERED DATA ==========
++--------+-------+---------+------+
+|event_id|revenue|partition|offset|
++--------+-------+---------+------+
+|REC-0001|100    |0        |0     |
+|REC-0002|200    |2        |0     |
+|REC-0003|300    |2        |1     |
+|REC-0004|400    |0        |1     |
+|REC-0005|500    |2        |2     |
+|REC-0006|600    |0        |2     |
+|REC-0007|700    |1        |0     |
+|REC-0008|800    |1        |1     |
+|REC-0009|900    |2        |3     |
+|REC-0010|1000   |2        |4     |
+|REC-0011|1100   |0        |3     |
+|REC-0012|1200   |0        |4     |
+|REC-0013|1300   |0        |5     |
+|REC-0014|1400   |1        |2     |
+|REC-0015|1500   |2        |5     |
+|REC-0016|1600   |1        |3     |
+|REC-0017|1700   |0        |6     |
+|REC-0018|1800   |2        |6     |
+|REC-0019|1900   |1        |4     |
+|REC-0020|2000   |2        |7     |
+|REC-0021|2100   |0        |7     |
+|REC-0022|2200   |1        |5     |
+|REC-0023|2300   |2        |8     |
+|REC-0024|2400   |2        |9     |
+|REC-0025|2500   |1        |6     |
+|REC-0026|2600   |0        |8     |
+|REC-0027|2700   |2        |10    |
+|REC-0028|2800   |0        |9     |
+|REC-0029|2900   |2        |11    |
+|REC-0030|3000   |1        |7     |
+|REC-0031|3100   |1        |8     |
+|REC-0032|3200   |1        |9     |
+|REC-0033|3300   |1        |10    |
+|REC-0034|3400   |0        |10    |
+|REC-0035|3500   |1        |11    |
+|REC-0036|3600   |1        |12    |
+|REC-0037|3700   |0        |11    |
+|REC-0038|3800   |2        |12    |
+|REC-0039|3900   |1        |13    |
+|REC-0040|4000   |2        |13    |
+|REC-0041|4100   |0        |12    |
+|REC-0042|4200   |2        |14    |
+|REC-0043|4300   |1        |14    |
+|REC-0044|4400   |0        |13    |
+|REC-0045|4500   |2        |15    |
+|REC-0046|4600   |1        |15    |
+|REC-0047|4700   |2        |16    |
+|REC-0048|4800   |1        |16    |
+|REC-0049|4900   |0        |14    |
+|REC-0050|5000   |1        |17    |
++--------+-------+---------+------+
+
+
+========== PARTITION DISTRIBUTION ==========
++---------+-----+
+|partition|count|
++---------+-----+
+|        0|   15|
+|        1|   18|
+|        2|   17|
++---------+-----+
+
+
+========== FINAL RECOVERY VALIDATION ==========
+Expected records       : 50
+Actual records         : 50
+Unique event IDs       : 50
+Duplicate records      : 0
+Unique Kafka offsets   : 50
+Missing records        : 0
+Unexpected records     : 0
+Expected revenue       : 127500
+Actual revenue         : 127500
+Incorrect revenue rows : 0
+
+ALL RECOVERY VALIDATION CHECKS PASSED
+ZERO DATA LOSS AND ZERO DUPLICATES IN RECOVERY TEST

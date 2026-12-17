@@ -1,0 +1,174 @@
+26/12/17 15:04:04 INFO ResourceUtils: ==============================================================
+26/12/17 15:04:04 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/17 15:04:04 INFO ResourceUtils: ==============================================================
+26/12/17 15:04:04 INFO SparkContext: Submitted application: WatermarkDeduplication
+26/12/17 15:04:04 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/17 15:04:04 INFO ResourceProfile: Limiting resource is cpu
+26/12/17 15:04:04 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/17 15:04:04 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/17 15:04:04 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/17 15:04:04 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/17 15:04:04 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/17 15:04:04 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/17 15:04:04 INFO Utils: Successfully started service 'sparkDriver' on port 35929.
+26/12/17 15:04:04 INFO SparkEnv: Registering MapOutputTracker
+26/12/17 15:04:04 INFO SparkEnv: Registering BlockManagerMaster
+26/12/17 15:04:04 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/17 15:04:04 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/17 15:04:04 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/17 15:04:05 INFO DiskBlockManager: Created local directory at /home/ubuntu/kafka-spark-streaming/data/spark_tmp/blockmgr-607e7fb3-9f33-45d1-a087-bf0978685cd4
+26/12/17 15:04:05 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/17 15:04:05 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar at spark://localhost:35929/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar at spark://localhost:35929/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar at spark://localhost:35929/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar at spark://localhost:35929/jars/org.apache.kafka_kafka-clients-3.9.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at spark://localhost:35929/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar at spark://localhost:35929/jars/org.apache.commons_commons-pool2-2.12.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar at spark://localhost:35929/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar at spark://localhost:35929/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar at spark://localhost:35929/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar at spark://localhost:35929/jars/org.slf4j_slf4j-api-2.0.16.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar at spark://localhost:35929/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar at file:///home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar
+26/12/17 15:04:05 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar at file:///home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar
+26/12/17 15:04:05 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar at file:///home/ubuntu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar
+26/12/17 15:04:05 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar at file:///home/ubuntu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.kafka_kafka-clients-3.9.1.jar
+26/12/17 15:04:05 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at file:///home/ubuntu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/com.google.code.findbugs_jsr305-3.0.0.jar
+26/12/17 15:04:05 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar at file:///home/ubuntu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.commons_commons-pool2-2.12.0.jar
+26/12/17 15:04:05 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar at file:///home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar
+26/12/17 15:04:05 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar at file:///home/ubuntu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.lz4_lz4-java-1.8.0.jar
+26/12/17 15:04:05 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar at file:///home/ubuntu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.xerial.snappy_snappy-java-1.1.10.7.jar
+26/12/17 15:04:05 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar at file:///home/ubuntu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.slf4j_slf4j-api-2.0.16.jar
+26/12/17 15:04:05 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar at file:///home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.hadoop_hadoop-client-api-3.4.1.jar
+26/12/17 15:04:05 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/17 15:04:05 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/17 15:04:05 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/17 15:04:05 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/17 15:04:05 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/17 15:04:05 INFO Executor: Starting executor ID driver on host localhost
+26/12/17 15:04:05 INFO Executor: OS info Linux, 7.0.0-1021-aws, amd64
+26/12/17 15:04:05 INFO Executor: Java version 17.0.21.1
+26/12/17 15:04:05 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/17 15:04:05 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@792035b7 for default.
+26/12/17 15:04:05 INFO Executor: Fetching file:///home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar
+26/12/17 15:04:05 INFO Executor: Fetching file:///home/ubuntu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.xerial.snappy_snappy-java-1.1.10.7.jar
+26/12/17 15:04:05 INFO Executor: Fetching file:///home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar
+26/12/17 15:04:05 INFO Executor: Fetching file:///home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar
+26/12/17 15:04:05 INFO Executor: Fetching file:///home/ubuntu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.commons_commons-pool2-2.12.0.jar
+26/12/17 15:04:05 INFO Executor: Fetching file:///home/ubuntu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.kafka_kafka-clients-3.9.1.jar
+26/12/17 15:04:05 INFO Executor: Fetching file:///home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.hadoop_hadoop-client-api-3.4.1.jar
+26/12/17 15:04:05 INFO Executor: Fetching file:///home/ubuntu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.slf4j_slf4j-api-2.0.16.jar
+26/12/17 15:04:05 INFO Executor: Fetching file:///home/ubuntu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar
+26/12/17 15:04:05 INFO Executor: Fetching file:///home/ubuntu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.lz4_lz4-java-1.8.0.jar
+26/12/17 15:04:05 INFO Executor: Fetching file:///home/ubuntu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/com.google.code.findbugs_jsr305-3.0.0.jar
+26/12/17 15:04:05 INFO Executor: Fetching spark://localhost:35929/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO TransportClientFactory: Successfully created connection to localhost/127.0.0.1:35929 after 38 ms (0 ms spent in bootstraps)
+26/12/17 15:04:05 INFO Utils: Fetching spark://localhost:35929/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp13462419082255081708.tmp
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp13462419082255081708.tmp has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar
+26/12/17 15:04:05 INFO Executor: Adding file:/home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar to class loader default
+26/12/17 15:04:05 INFO Executor: Fetching spark://localhost:35929/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Fetching spark://localhost:35929/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp6432665185784983827.tmp
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp6432665185784983827.tmp has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/com.google.code.findbugs_jsr305-3.0.0.jar
+26/12/17 15:04:05 INFO Executor: Adding file:/home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/com.google.code.findbugs_jsr305-3.0.0.jar to class loader default
+26/12/17 15:04:05 INFO Executor: Fetching spark://localhost:35929/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Fetching spark://localhost:35929/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp16702492277230745132.tmp
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp16702492277230745132.tmp has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.hadoop_hadoop-client-api-3.4.1.jar
+26/12/17 15:04:05 INFO Executor: Adding file:/home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.hadoop_hadoop-client-api-3.4.1.jar to class loader default
+26/12/17 15:04:05 INFO Executor: Fetching spark://localhost:35929/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Fetching spark://localhost:35929/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp928387257563331476.tmp
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp928387257563331476.tmp has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar
+26/12/17 15:04:05 INFO Executor: Adding file:/home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar to class loader default
+26/12/17 15:04:05 INFO Executor: Fetching spark://localhost:35929/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Fetching spark://localhost:35929/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp6753974863270218931.tmp
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp6753974863270218931.tmp has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar
+26/12/17 15:04:05 INFO Executor: Adding file:/home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar to class loader default
+26/12/17 15:04:05 INFO Executor: Fetching spark://localhost:35929/jars/org.apache.commons_commons-pool2-2.12.0.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Fetching spark://localhost:35929/jars/org.apache.commons_commons-pool2-2.12.0.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp7656011088816000167.tmp
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp7656011088816000167.tmp has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.commons_commons-pool2-2.12.0.jar
+26/12/17 15:04:05 INFO Executor: Adding file:/home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.commons_commons-pool2-2.12.0.jar to class loader default
+26/12/17 15:04:05 INFO Executor: Fetching spark://localhost:35929/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1797519844301
+26/12/17 15:04:05 INFO Utils: Fetching spark://localhost:35929/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp7018401644201730327.tmp
+26/12/17 15:04:05 INFO Utils: /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp7018401644201730327.tmp has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.xerial.snappy_snappy-java-1.1.10.7.jar
+26/12/17 15:04:06 INFO Executor: Adding file:/home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.xerial.snappy_snappy-java-1.1.10.7.jar to class loader default
+26/12/17 15:04:06 INFO Executor: Fetching spark://localhost:35929/jars/org.slf4j_slf4j-api-2.0.16.jar with timestamp 1797519844301
+26/12/17 15:04:06 INFO Utils: Fetching spark://localhost:35929/jars/org.slf4j_slf4j-api-2.0.16.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp912010915852284805.tmp
+26/12/17 15:04:06 INFO Utils: /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp912010915852284805.tmp has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.slf4j_slf4j-api-2.0.16.jar
+26/12/17 15:04:06 INFO Executor: Adding file:/home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.slf4j_slf4j-api-2.0.16.jar to class loader default
+26/12/17 15:04:06 INFO Executor: Fetching spark://localhost:35929/jars/org.apache.kafka_kafka-clients-3.9.1.jar with timestamp 1797519844301
+26/12/17 15:04:06 INFO Utils: Fetching spark://localhost:35929/jars/org.apache.kafka_kafka-clients-3.9.1.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp14654196512247723220.tmp
+26/12/17 15:04:06 INFO Utils: /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp14654196512247723220.tmp has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.kafka_kafka-clients-3.9.1.jar
+26/12/17 15:04:06 INFO Executor: Adding file:/home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.kafka_kafka-clients-3.9.1.jar to class loader default
+26/12/17 15:04:06 INFO Executor: Fetching spark://localhost:35929/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar with timestamp 1797519844301
+26/12/17 15:04:06 INFO Utils: Fetching spark://localhost:35929/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp4544785963703632337.tmp
+26/12/17 15:04:06 INFO Utils: /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp4544785963703632337.tmp has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar
+26/12/17 15:04:06 INFO Executor: Adding file:/home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar to class loader default
+26/12/17 15:04:06 INFO Executor: Fetching spark://localhost:35929/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1797519844301
+26/12/17 15:04:06 INFO Utils: Fetching spark://localhost:35929/jars/org.lz4_lz4-java-1.8.0.jar to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp14332064900602144686.tmp
+26/12/17 15:04:06 INFO Utils: /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/fetchFileTemp14332064900602144686.tmp has been previously copied to /home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.lz4_lz4-java-1.8.0.jar
+26/12/17 15:04:06 INFO Executor: Adding file:/home/ubuntu/kafka-spark-streaming/data/spark_tmp/spark-669a3389-9d0f-4ce5-a471-121bfd4778c4/userFiles-5df6507c-5414-46e2-9299-c1a7d02cb97c/org.lz4_lz4-java-1.8.0.jar to class loader default
+26/12/17 15:04:06 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 35143.
+26/12/17 15:04:06 INFO NettyBlockTransferService: Server created on localhost:35143
+26/12/17 15:04:06 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/17 15:04:06 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 35143, None)
+26/12/17 15:04:06 INFO BlockManagerMasterEndpoint: Registering block manager localhost:35143 with 434.4 MiB RAM, BlockManagerId(driver, localhost, 35143, None)
+26/12/17 15:04:06 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 35143, None)
+26/12/17 15:04:06 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 35143, None)
+26/12/17 15:04:12 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/17 15:04:17 WARN HDFSBackedStateStoreProvider: The state for version 5 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/17 15:04:17 WARN HDFSBackedStateStoreProvider: The state for version 5 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+
+========== STREAMING STATE METRICS ==========
+
+Batch ID: 5
+Input rows: 1
+Event time: {'min': '2026-12-17T10:10:00.000Z', 'avg': '2026-12-17T10:10:00.000Z', 'watermark': '2026-12-17T10:03:00.000Z', 'max': '2026-12-17T10:10:00.000Z'}
+State rows: 3
+Updated rows: 1
+Removed rows: 0
+Dropped by watermark: 0
+Custom metrics: {"stateOnCurrentVersionSizeBytes": 816, "loadedMapCacheHitCount": 0, "loadedMapCacheMissCount": 2, "numDroppedDuplicateRows": 0}
+
+Batch ID: 6
+Input rows: 0
+Event time: {'watermark': '2026-12-17T10:08:00.000Z'}
+State rows: 1
+Updated rows: 0
+Removed rows: 2
+Dropped by watermark: 0
+Custom metrics: {"stateOnCurrentVersionSizeBytes": 448, "loadedMapCacheHitCount": 2, "loadedMapCacheMissCount": 2, "numDroppedDuplicateRows": 0}
+
+========== ACCEPTED EVENTS ==========
++--------+-------------------+-------+
+|event_id|event_timestamp    |revenue|
++--------+-------------------+-------+
+|E001    |2026-12-17 10:00:00|1000   |
+|E002    |2026-12-17 10:01:00|2000   |
+|E005    |2026-12-17 10:04:30|5000   |
+|E003    |2026-12-17 10:05:00|3000   |
+|E006    |2026-12-17 10:10:00|6000   |
++--------+-------------------+-------+
+
+TOTAL ACCEPTED EVENTS: 5
+WATERMARK DEDUPLICATION COMPLETED

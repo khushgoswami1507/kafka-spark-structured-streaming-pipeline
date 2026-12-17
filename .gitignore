@@ -1,0 +1,33 @@
+# Generated runtime data
+data/
+output/
+checkpoints/
+logs/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials and secrets
+*.pem
+*.key
+.env
+.env.*
+.aws/
+.ssh/
+credentials
+secrets/
+
+# Runtime files
+*.pid
+*.crc
+*.log
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

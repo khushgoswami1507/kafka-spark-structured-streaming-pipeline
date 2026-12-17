@@ -1,0 +1,49 @@
+26/12/17 14:55:50 INFO ResourceUtils: ==============================================================
+26/12/17 14:55:50 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/17 14:55:50 INFO ResourceUtils: ==============================================================
+26/12/17 14:55:50 INFO SparkContext: Submitted application: WindowAnalytics-tumbling
+26/12/17 14:55:50 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/17 14:55:50 INFO ResourceProfile: Limiting resource is cpu
+26/12/17 14:55:50 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/17 14:55:50 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/17 14:55:50 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/17 14:55:50 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/17 14:55:50 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/17 14:55:50 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/17 14:55:50 INFO Utils: Successfully started service 'sparkDriver' on port 39493.
+26/12/17 14:55:50 INFO SparkEnv: Registering MapOutputTracker
+26/12/17 14:55:50 INFO SparkEnv: Registering BlockManagerMaster
+26/12/17 14:55:50 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/17 14:55:50 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/17 14:55:50 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/17 14:55:50 INFO DiskBlockManager: Created local directory at /home/ubuntu/kafka-spark-streaming/data/spark_tmp/blockmgr-f997e016-eee3-4b62-9ecb-c688e804ca06
+26/12/17 14:55:50 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/17 14:55:50 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/17 14:55:50 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/17 14:55:50 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/17 14:55:50 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/17 14:55:50 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/17 14:55:51 INFO Executor: Starting executor ID driver on host localhost
+26/12/17 14:55:51 INFO Executor: OS info Linux, 7.0.0-1021-aws, amd64
+26/12/17 14:55:51 INFO Executor: Java version 17.0.21.1
+26/12/17 14:55:51 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/17 14:55:51 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@5ea402be for default.
+26/12/17 14:55:51 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 39319.
+26/12/17 14:55:51 INFO NettyBlockTransferService: Server created on localhost:39319
+26/12/17 14:55:51 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/17 14:55:51 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 39319, None)
+26/12/17 14:55:51 INFO BlockManagerMasterEndpoint: Registering block manager localhost:39319 with 434.4 MiB RAM, BlockManagerId(driver, localhost, 39319, None)
+26/12/17 14:55:51 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 39319, None)
+26/12/17 14:55:51 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 39319, None)
+26/12/17 14:55:58 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+
+========== TUMBLING WINDOW ==========
+BATCH ID: 0
++-------------------+-------------------+-----------+-------------+---------------+-----------------+
+|window_start       |window_end         |order_count|total_revenue|avg_order_value|high_value_orders|
++-------------------+-------------------+-----------+-------------+---------------+-----------------+
+|2026-12-17 14:24:00|2026-12-17 14:25:00|4          |322544       |80636.0        |3                |
+|2026-12-17 14:34:00|2026-12-17 14:35:00|90         |6225913      |69176.81       |47               |
++-------------------+-------------------+-----------+-------------+---------------+-----------------+
+
+TUMBLING WINDOW ANALYTICS COMPLETED

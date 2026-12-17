@@ -1,0 +1,83 @@
+26/12/17 15:09:47 INFO ResourceUtils: ==============================================================
+26/12/17 15:09:47 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/17 15:09:47 INFO ResourceUtils: ==============================================================
+26/12/17 15:09:47 INFO SparkContext: Submitted application: PaymentJoinValidation
+26/12/17 15:09:47 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/17 15:09:47 INFO ResourceProfile: Limiting resource is cpu
+26/12/17 15:09:47 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/17 15:09:47 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/17 15:09:47 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/17 15:09:47 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/17 15:09:47 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/17 15:09:47 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/17 15:09:47 INFO Utils: Successfully started service 'sparkDriver' on port 39961.
+26/12/17 15:09:47 INFO SparkEnv: Registering MapOutputTracker
+26/12/17 15:09:47 INFO SparkEnv: Registering BlockManagerMaster
+26/12/17 15:09:47 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/17 15:09:47 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/17 15:09:47 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/17 15:09:47 INFO DiskBlockManager: Created local directory at /home/ubuntu/kafka-spark-streaming/data/spark_tmp/blockmgr-e7c4dbb5-1190-4310-80a0-afaf29d66dfd
+26/12/17 15:09:48 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/17 15:09:48 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/17 15:09:48 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/17 15:09:48 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/17 15:09:48 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/17 15:09:48 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/17 15:09:48 INFO Executor: Starting executor ID driver on host localhost
+26/12/17 15:09:48 INFO Executor: OS info Linux, 7.0.0-1021-aws, amd64
+26/12/17 15:09:48 INFO Executor: Java version 17.0.21.1
+26/12/17 15:09:48 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/17 15:09:48 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@67a56fe0 for default.
+26/12/17 15:09:48 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 42401.
+26/12/17 15:09:48 INFO NettyBlockTransferService: Server created on localhost:42401
+26/12/17 15:09:48 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/17 15:09:48 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 42401, None)
+26/12/17 15:09:48 INFO BlockManagerMasterEndpoint: Registering block manager localhost:42401 with 434.4 MiB RAM, BlockManagerId(driver, localhost, 42401, None)
+26/12/17 15:09:48 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 42401, None)
+26/12/17 15:09:48 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 42401, None)
+
+========== JOINED ORDERS ==========
++------------------------------------+-----------+-----------+--------------+----------------+
+|order_id                            |category   |order_value|payment_status|realized_revenue|
++------------------------------------+-----------+-----------+--------------+----------------+
+|8d5b32f7-5a31-47ef-975e-8fd5a161d28d|Sports     |91706      |SUCCESS       |91706           |
+|9c640df1-8be0-4f0d-9909-8eefc3c76bd3|Fashion    |6178       |SUCCESS       |6178            |
+|ee0494a9-d077-49d9-ac5f-14c0e5cf062b|Electronics|38130      |SUCCESS       |38130           |
+|cb6564cf-b36d-4225-89f6-4f0d2193b725|Sports     |11295      |SUCCESS       |11295           |
+|791ed985-261b-4ebf-ab95-6a628598d139|Grocery    |74540      |SUCCESS       |74540           |
+|2d7bc838-f7fa-41d1-a470-0408dea02235|Electronics|18540      |SUCCESS       |18540           |
+|5f0b5dcf-b5db-4fa6-9b61-c2e0a9e0ee16|Electronics|21754      |SUCCESS       |21754           |
+|f4902173-8cfe-4629-b119-b3e17c08520e|Books      |10287      |SUCCESS       |10287           |
+|bda3440b-b3c1-41ea-acde-92b1ec179aeb|Fashion    |110376     |SUCCESS       |110376          |
+|8d746be6-bf2c-4c53-ad74-61fc0a8a23d3|Grocery    |80876      |SUCCESS       |80876           |
++------------------------------------+-----------+-----------+--------------+----------------+
+only showing top 10 rows
+
+========== PAYMENT STATUS SUMMARY ==========
++--------------+------+-----------+----------------+
+|payment_status|orders|order_value|realized_revenue|
++--------------+------+-----------+----------------+
+|       SUCCESS|    82|    5888256|         5888256|
+|        FAILED|     8|     406062|               0|
++--------------+------+-----------+----------------+
+
+
+========== CATEGORY WISE REALIZED REVENUE ==========
++-----------+----------------+
+|   category|realized_revenue|
++-----------+----------------+
+|    Grocery|         1686079|
+|     Sports|         1252110|
+|    Fashion|         1142704|
+|Electronics|         1046704|
+|      Books|          760659|
++-----------+----------------+
+
+
+========== FINAL JOIN VALIDATION ==========
+Unique input orders : 90
+Matched rows        : 90
+Unique matched IDs  : 90
+Unmatched orders    : 0
+Amount mismatches   : 0
+ALL JOIN VALIDATION CHECKS PASSED

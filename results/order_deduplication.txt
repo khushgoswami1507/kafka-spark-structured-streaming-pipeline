@@ -1,0 +1,47 @@
+26/12/17 15:07:39 INFO ResourceUtils: ==============================================================
+26/12/17 15:07:39 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/17 15:07:39 INFO ResourceUtils: ==============================================================
+26/12/17 15:07:39 INFO SparkContext: Submitted application: OrderDeduplication
+26/12/17 15:07:39 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/17 15:07:39 INFO ResourceProfile: Limiting resource is cpu
+26/12/17 15:07:39 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/17 15:07:39 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/17 15:07:39 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/17 15:07:39 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/17 15:07:39 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/17 15:07:39 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/17 15:07:40 INFO Utils: Successfully started service 'sparkDriver' on port 39909.
+26/12/17 15:07:40 INFO SparkEnv: Registering MapOutputTracker
+26/12/17 15:07:40 INFO SparkEnv: Registering BlockManagerMaster
+26/12/17 15:07:40 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/17 15:07:40 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/17 15:07:40 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/17 15:07:40 INFO DiskBlockManager: Created local directory at /home/ubuntu/kafka-spark-streaming/data/spark_tmp/blockmgr-c06f631b-4850-4bff-8f65-0d1afd3ce501
+26/12/17 15:07:40 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/17 15:07:40 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/17 15:07:40 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/17 15:07:40 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/17 15:07:40 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/17 15:07:40 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/17 15:07:40 INFO Executor: Starting executor ID driver on host localhost
+26/12/17 15:07:40 INFO Executor: OS info Linux, 7.0.0-1021-aws, amd64
+26/12/17 15:07:40 INFO Executor: Java version 17.0.21.1
+26/12/17 15:07:40 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/17 15:07:40 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@67a56fe0 for default.
+26/12/17 15:07:40 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 45831.
+26/12/17 15:07:40 INFO NettyBlockTransferService: Server created on localhost:45831
+26/12/17 15:07:40 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/17 15:07:40 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 45831, None)
+26/12/17 15:07:40 INFO BlockManagerMasterEndpoint: Registering block manager localhost:45831 with 434.4 MiB RAM, BlockManagerId(driver, localhost, 45831, None)
+26/12/17 15:07:40 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 45831, None)
+26/12/17 15:07:40 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 45831, None)
+26/12/17 15:07:47 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+
+========== DEDUPLICATED ORDERS ==========
++------------+-------------+-----------------+
+|total_orders|unique_events|corrected_revenue|
++------------+-------------+-----------------+
+|          90|           90|          6294318|
++------------+-------------+-----------------+
+
+ORDER DEDUPLICATION COMPLETED

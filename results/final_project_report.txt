@@ -1,0 +1,108 @@
+========== DATA QUALITY ==========
++--------------------+-----+
+|    rejection_reason|count|
++--------------------+-----+
+|    INVALID_QUANTITY|    2|
+|INVALID_JSON_OR_S...|    4|
++--------------------+-----+
+
+
+========== STREAMING METRICS ==========
++-------------+-------------+-------------+
+|valid_records|unique_events|total_revenue|
++-------------+-------------+-------------+
+|           94|           90|      6548457|
++-------------+-------------+-------------+
+
+Valid records     : 94
+Rejected records  : 6
+Total processed   : 100
+Duplicate events  : 4
+STREAMING DATA RECONCILIATION PASSED
+========== ORDER DEDUPLICATION ==========
+========== DEDUPLICATED ORDERS ==========
++------------+-------------+-----------------+
+|total_orders|unique_events|corrected_revenue|
++------------+-------------+-----------------+
+|          90|           90|          6294318|
++------------+-------------+-----------------+
+
+ORDER DEDUPLICATION COMPLETED
+========== WATERMARK VALIDATION ==========
+========== STREAMING STATE METRICS ==========
+
+Batch ID: 5
+Input rows: 1
+Event time: {'min': '2026-12-17T10:10:00.000Z', 'avg': '2026-12-17T10:10:00.000Z', 'watermark': '2026-12-17T10:03:00.000Z', 'max': '2026-12-17T10:10:00.000Z'}
+State rows: 3
+Updated rows: 1
+Removed rows: 0
+Dropped by watermark: 0
+Custom metrics: {"stateOnCurrentVersionSizeBytes": 816, "loadedMapCacheHitCount": 0, "loadedMapCacheMissCount": 2, "numDroppedDuplicateRows": 0}
+
+Batch ID: 6
+Input rows: 0
+Event time: {'watermark': '2026-12-17T10:08:00.000Z'}
+State rows: 1
+Updated rows: 0
+Removed rows: 2
+Dropped by watermark: 0
+Custom metrics: {"stateOnCurrentVersionSizeBytes": 448, "loadedMapCacheHitCount": 2, "loadedMapCacheMissCount": 2, "numDroppedDuplicateRows": 0}
+
+========== ACCEPTED EVENTS ==========
++--------+-------------------+-------+
+|event_id|event_timestamp    |revenue|
++--------+-------------------+-------+
+|E001    |2026-12-17 10:00:00|1000   |
+|E002    |2026-12-17 10:01:00|2000   |
+|E005    |2026-12-17 10:04:30|5000   |
+|E003    |2026-12-17 10:05:00|3000   |
+|E006    |2026-12-17 10:10:00|6000   |
++--------+-------------------+-------+
+
+TOTAL ACCEPTED EVENTS: 5
+WATERMARK DEDUPLICATION COMPLETED
+========== PAYMENT RECONCILIATION ==========
+========== PAYMENT STATUS SUMMARY ==========
++--------------+------+-----------+----------------+
+|payment_status|orders|order_value|realized_revenue|
++--------------+------+-----------+----------------+
+|       SUCCESS|    82|    5888256|         5888256|
+|        FAILED|     8|     406062|               0|
++--------------+------+-----------+----------------+
+
+
+========== CATEGORY WISE REALIZED REVENUE ==========
++-----------+----------------+
+|   category|realized_revenue|
++-----------+----------------+
+|    Grocery|         1686079|
+|     Sports|         1252110|
+|    Fashion|         1142704|
+|Electronics|         1046704|
+|      Books|          760659|
++-----------+----------------+
+
+
+========== FINAL JOIN VALIDATION ==========
+Unique input orders : 90
+Matched rows        : 90
+Unique matched IDs  : 90
+Unmatched orders    : 0
+Amount mismatches   : 0
+ALL JOIN VALIDATION CHECKS PASSED
+========== FAILURE RECOVERY ==========
+========== FINAL RECOVERY VALIDATION ==========
+Expected records       : 50
+Actual records         : 50
+Unique event IDs       : 50
+Duplicate records      : 0
+Unique Kafka offsets   : 50
+Missing records        : 0
+Unexpected records     : 0
+Expected revenue       : 127500
+Actual revenue         : 127500
+Incorrect revenue rows : 0
+
+ALL RECOVERY VALIDATION CHECKS PASSED
+ZERO DATA LOSS AND ZERO DUPLICATES IN RECOVERY TEST
